@@ -26,7 +26,7 @@ Write a Python program to check if a string contains all letters of the alphabet
 Code:
 https://github.com/nikhilgurram97/python-lab-assignments/blob/master/file2.py
 Output1:
-![](https://github.com/nikhilgurram97/python-lab-assignments/blob/master/file4%20op1.png)
+![](https://github.com/nikhilgurram97/python-lab-assignments/blob/master/file%202%20op.png)
 Output2:
 ![](https://github.com/nikhilgurram97/python-lab-assignments/blob/master/file%202%20op2.png)
 
